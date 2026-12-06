@@ -17,7 +17,6 @@ title: Casa Virtual de Picóscar
         </div>
     </div>
 </section>
-Gestor de Sua Corporación Cultural
 <script>
     // Configuración de imágenes de la puerta
     const doorImages = [
