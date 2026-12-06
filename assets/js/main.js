@@ -7,17 +7,18 @@
 // ready: false → se muestra apagado ("próximamente"). Al crear la página, cámbialo a true.
 const NAV = [
     { label: 'Picóscar',     href: '/picoscar/',     ready: true  },
-    { label: 'SUA',          href: '/sua/',          ready: false },
-    { label: 'Cinelibertad', href: '/cinelibertad/', ready: false },
-    { label: 'Audiovisual',  href: '/audiovisual/',  ready: false },
-    { label: 'Textual',      href: '/textual/',      ready: false }
+    { label: 'SUA',          href: 'https://linktr.ee/suaclubartes',          ready: true },
+   // { label: 'SUA',          href: '/sua/',          ready: false },
+   // { label: 'Cinelibertad', href: '/cinelibertad/', ready: false },
+   // { label: 'Audiovisual',  href: '/audiovisual/',  ready: false },
+   // { label: 'Textual',      href: '/textual/',      ready: false }
 ];
 
 // ───────── REDES ─────────
 const SOCIAL = [
     { icon: 'instagram', title: 'Instagram', href: 'https://instagram.com/picoscar' },
     { icon: 'facebook',  title: 'Facebook',  href: 'https://facebook.com/picoscar' },
-    { icon: 'github',    title: 'GitHub',    href: 'https://github.com/picoscar' },
+    //{ icon: 'github',    title: 'GitHub',    href: 'https://github.com/picoscar' },
     { icon: 'linkedin',  title: 'LinkedIn',  href: 'https://linkedin.com/in/picoscar' },
     { icon: 'youtube',   title: 'YouTube',   href: 'https://youtube.com/@picoscar' },
     { icon: 'email',     title: 'Email',     href: 'mailto:email@picoscar.com' }
