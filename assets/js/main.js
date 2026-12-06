@@ -6,8 +6,8 @@
 // ready: true  → la página existe y el enlace funciona.
 // ready: false → se muestra apagado ("próximamente"). Al crear la página, cámbialo a true.
 const NAV = [
-    { label: 'Picóscar',     href: '/picoscar/',     ready: true  },
-    { label: 'SUA',          href: 'https://linktr.ee/suaclubartes',          ready: true },
+    { label: 'Picóscar',     href: '/picoscar/',     ready: true,  newTab: false   },
+    { label: 'SUA',          href: 'https://linktr.ee/suaclubartes',          ready: true, newTab: true },
    // { label: 'SUA',          href: '/sua/',          ready: false },
    // { label: 'Cinelibertad', href: '/cinelibertad/', ready: false },
    // { label: 'Audiovisual',  href: '/audiovisual/',  ready: false },
@@ -43,7 +43,8 @@ const here = location.pathname.replace(/index\.html$/, '');
 const navHTML = NAV.map(n => {
     if (!n.ready) return `<li><span class="soon" title="Próximamente">${n.label}</span></li>`;
     const current = here === n.href ? ' aria-current="page"' : '';
-    return `<li><a href="${n.href}"${current}>${n.label}</a></li>`;
+    const target = n.newTab ? ' target="_blank" rel="noopener"' : '';
+    return `<li><a href="${n.href}"${target}${current}>${n.label}</a></li>`;
 }).join('');
 
 document.body.insertAdjacentHTML('afterbegin', `
