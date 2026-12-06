@@ -104,7 +104,7 @@ header {
 }
 
 /* Lista de enlaces del menú (oculta por ahora, ver index.html) */
-.modal ul { list-style: none; display: none; }
+.modal ul { list-style: none; }
 .modal li { margin-bottom: 1.5rem; }
 
 .modal ul a {
